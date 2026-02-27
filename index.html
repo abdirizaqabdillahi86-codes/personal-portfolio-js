@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdirizaq Abdullahi — Software Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-line"></div>
+      <span class="loader-text">Loading</span>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">AM</a>
+    <ul class="nav-links">
+      <li><a href="#about"   class="nav-link">About</a></li>
+      <li><a href="#work"    class="nav-link">Work</a></li>
+      <li><a href="#skills"  class="nav-link">Skills</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="nav-burger" id="navBurger" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about"   class="mob-link">About</a></li>
+      <li><a href="#work"    class="mob-link">Work</a></li>
+      <li><a href="#skills"  class="mob-link">Skills</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-text">PORTFOLIO</div>
+
+    <div class="hero-content">
+      <div class="hero-tag reveal">Full-Stack Developer &amp; UI Designer</div>
+      <h1 class="hero-name reveal">
+        <span class="hero-first">Abdirizaq</span>
+        <span class="hero-last"><em>Abdullahi</em></span>
+      </h1>
+      <p class="hero-desc reveal">
+        I craft digital experiences that balance beauty with function —
+        from pixel-perfect interfaces to robust backend systems.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#work" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+    </div>
+
+    <div class="hero-aside reveal">
+      <div class="hero-avatar-wrap">
+        <div class="hero-avatar">
+          <div class="avatar-initials">AM</div>
+          <div class="avatar-ring"></div>
+          <div class="avatar-ring ring2"></div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="20">0</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="6">0</span>
+          <span class="stat-label">Months Exp.</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="5">0</span>
+          <span class="stat-label">Clients</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════ MARQUEE ═══════════ -->
+  <div class="marquee-bar">
+    <div class="marquee-track">
+      <span>React</span><span class="dot">·</span>
+      <span>Node.js</span><span class="dot">·</span>
+      <span>TypeScript</span><span class="dot">·</span>
+      <span>UI Design</span><span class="dot">·</span>
+      <span>PostgreSQL</span><span class="dot">·</span>
+      <span>AWS</span><span class="dot">·</span>
+      <span>Figma</span><span class="dot">·</span>
+      <span>Next.js</span><span class="dot">·</span>
+      <span>GraphQL</span><span class="dot">·</span>
+      <span>Motion</span><span class="dot">·</span>
+      <!-- duplicate for seamless loop -->
+      <span>React</span><span class="dot">·</span>
+      <span>Node.js</span><span class="dot">·</span>
+      <span>TypeScript</span><span class="dot">·</span>
+      <span>UI Design</span><span class="dot">·</span>
+      <span>PostgreSQL</span><span class="dot">·</span>
+      <span>AWS</span><span class="dot">·</span>
+      <span>Figma</span><span class="dot">·</span>
+      <span>Next.js</span><span class="dot">·</span>
+      <span>GraphQL</span><span class="dot">·</span>
+      <span>Motion</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ═══════════ ABOUT ═══════════ -->
+  <section class="about" id="about">
+    <div class="section-label reveal">01 — About</div>
+    <div class="about-grid">
+      <div class="about-left">
+        <h2 class="about-heading reveal">
+          Turning ideas into<br/><em>remarkable</em><br/>digital products.
+        </h2>
+      </div>
+      <div class="about-right">
+        <p class="reveal">
+          Hi, I'm Abdirizaq — a full-stack developer based in Nairobi, Kenya with a
+          passion for crafting software that people genuinely enjoy using. I
+          believe great products live at the intersection of engineering precision
+          and thoughtful design.
+        </p>
+        <p class="reveal">
+          When I'm not writing code, you'll find me exploring design systems,
+          contributing to open-source projects, or hiking somewhere with poor
+          cell coverage — which is just fine.
+        </p>
+        <div class="about-pills reveal">
+          <span class="pill">Open to work</span>
+          <span class="pill pill-outline">Remote-friendly</span>
+          <span class="pill pill-outline">Nairobi, Kenya</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ WORK ═══════════ -->
+  <section class="work" id="work">
+    <div class="section-label reveal">02 — Selected Work</div>
+    <h2 class="section-title reveal">Projects that<br/><em>matter</em></h2>
+
+    <div class="projects-grid">
+
+      <article class="project-card reveal" data-index="01">
+        <div class="project-img" style="background: linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);">
+          <div class="project-img-label">Fullstack</div>
+          <div class="project-screen">
+            <div class="screen-bar"></div>
+            <div class="screen-lines">
+              <div></div><div></div><div></div><div></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Luminary SaaS</h3>
+          <p class="project-desc">A subscription analytics platform serving 12,000+ users. Real-time dashboards, billing integrations, and team management.</p>
+          <div class="project-tags">
+            <span>Next.js</span><span>PostgreSQL</span><span>Stripe</span>
+          </div>
+          <a href="#" class="project-link">View Case Study →</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-index="02">
+        <div class="project-img" style="background: linear-gradient(135deg,#2d1b69,#11998e,#38ef7d);">
+          <div class="project-img-label">Mobile + Web</div>
+          <div class="project-screen project-screen-mobile">
+            <div class="mobile-notch"></div>
+            <div class="screen-lines">
+              <div></div><div></div><div></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Verdant Health App</h3>
+          <p class="project-desc">Wellness tracking application with AI-driven insights. Built with React Native for iOS &amp; Android with a shared GraphQL API.</p>
+          <div class="project-tags">
+            <span>React Native</span><span>GraphQL</span><span>AI</span>
+          </div>
+          <a href="#" class="project-link">View Case Study →</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-index="03">
+        <div class="project-img" style="background: linear-gradient(135deg,#c94b4b,#4b134f);">
+          <div class="project-img-label">E-Commerce</div>
+          <div class="project-screen">
+            <div class="screen-bar"></div>
+            <div class="screen-lines">
+              <div></div><div></div><div></div><div></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">Ember Boutique</h3>
+          <p class="project-desc">High-fashion e-commerce storefront with custom CMS, inventory management, and an editorial-style shopping experience.</p>
+          <div class="project-tags">
+            <span>Shopify</span><span>TypeScript</span><span>Sanity</span>
+          </div>
+          <a href="#" class="project-link">View Case Study →</a>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-index="04">
+        <div class="project-img" style="background: linear-gradient(135deg,#f7971e,#ffd200);">
+          <div class="project-img-label">Open Source</div>
+          <div class="project-screen">
+            <div class="screen-bar" style="background:rgba(0,0,0,0.2)"></div>
+            <div class="screen-lines dark">
+              <div></div><div></div><div></div><div></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3 class="project-title">ChartKit OSS</h3>
+          <p class="project-desc">A lightweight, accessible charting library for React. 2.3k GitHub stars, used by teams at Stripe and Linear.</p>
+          <div class="project-tags">
+            <span>TypeScript</span><span>D3.js</span><span>OSS</span>
+          </div>
+          <a href="#" class="project-link">View on GitHub →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══════════ SKILLS ═══════════ -->
+  <section class="skills" id="skills">
+    <div class="section-label reveal">03 — Skills</div>
+    <h2 class="section-title reveal">Tools &amp;<br/><em>expertise</em></h2>
+
+    <div class="skills-container">
+      <div class="skill-group reveal">
+        <div class="skill-group-title">Frontend</div>
+        <div class="skill-bars">
+          <div class="skill-item"><span>React / Next.js</span><div class="bar"><div class="bar-fill" data-w="95"></div></div></div>
+          <div class="skill-item"><span>TypeScript</span><div class="bar"><div class="bar-fill" data-w="90"></div></div></div>
+          <div class="skill-item"><span>CSS / Animation</span><div class="bar"><div class="bar-fill" data-w="88"></div></div></div>
+          <div class="skill-item"><span>Figma / Design</span><div class="bar"><div class="bar-fill" data-w="80"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <div class="skill-group-title">Backend</div>
+        <div class="skill-bars">
+          <div class="skill-item"><span>Node.js / Express</span><div class="bar"><div class="bar-fill" data-w="92"></div></div></div>
+          <div class="skill-item"><span>PostgreSQL</span><div class="bar"><div class="bar-fill" data-w="85"></div></div></div>
+          <div class="skill-item"><span>GraphQL</span><div class="bar"><div class="bar-fill" data-w="80"></div></div></div>
+          <div class="skill-item"><span>AWS / DevOps</span><div class="bar"><div class="bar-fill" data-w="72"></div></div></div>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <div class="skill-group-title">Craft</div>
+        <ul class="skill-list">
+          <li>Performance optimization</li>
+          <li>Accessibility (WCAG 2.1)</li>
+          <li>Design systems</li>
+          <li>API architecture</li>
+          <li>Code reviews &amp; mentoring</li>
+          <li>Agile / Scrum</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ TESTIMONIAL ═══════════ -->
+  <section class="testimonials">
+    <div class="testimonial-slider" id="testimonialSlider">
+
+      <div class="testimonial active">
+        <blockquote>
+          "Abdirizaq delivered the project on time and well above our expectations.
+          The attention to detail in the UI alone saved us weeks of design revisions."
+        </blockquote>
+        <cite>— Sarah Chen, CTO at Luminary</cite>
+      </div>
+
+      <div class="testimonial">
+        <blockquote>
+          "Working with Abdirizaq felt like having a senior engineer and a designer
+          in one. The codebase is clean, documented, and a joy to build on."
+        </blockquote>
+        <cite>— Marco Rivera, Founder at Verdant</cite>
+      </div>
+
+      <div class="testimonial">
+        <blockquote>
+          "Abdirizaq's OSS contributions to our project were game-changing.
+          The PR quality and communication were exemplary."
+        </blockquote>
+        <cite>— Priya Nair, Engineering Lead at Stripe</cite>
+      </div>
+
+    </div>
+    <div class="testimonial-dots" id="testimonialDots">
+      <button class="t-dot active" data-idx="0"></button>
+      <button class="t-dot" data-idx="1"></button>
+      <button class="t-dot" data-idx="2"></button>
+    </div>
+  </section>
+
+  <!-- ═══════════ CONTACT ═══════════ -->
+  <section class="contact" id="contact">
+    <div class="section-label reveal">04 — Contact</div>
+    <div class="contact-grid">
+      <div class="contact-left">
+        <h2 class="contact-heading reveal">
+          Got a project<br/>in mind?<br/><em>Let's build it.</em>
+        </h2>
+        <div class="contact-details reveal">
+          <a href="mailto:abdirizaq@gmail.dev" class="contact-item">
+            <span class="ci-label">Email</span>
+            <span class="ci-val">abdirizaq@gmail.dev</span>
+          </a>
+          <a href="#" class="contact-item">
+            <span class="ci-label">LinkedIn</span>
+            <span class="ci-val">linkedin.com/in/abdirizaq</span>
+          </a>
+          <a href="#" class="contact-item">
+            <span class="ci-label">GitHub</span>
+            <span class="ci-val">github.com/abdirizaq</span>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-field">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="jane@example.com" required />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" placeholder="Project inquiry…" />
+        </div>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-submit">
+          <span class="btn-text">Send Message</span>
+          <span class="btn-arrow">→</span>
+        </button>
+        <div class="form-success" id="formSuccess">
+          ✓ Message sent! I'll get back to you within 24 hours.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Abdirizaq Abdullahi</div>
+      <p class="footer-copy">© 2025 Abdirizaq Abdullahi. Designed &amp; built with care.</p>
+      <div class="footer-links">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Twitter</a>
+        <a href="#">Dribbble</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
